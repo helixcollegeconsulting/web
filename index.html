@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helix College Consulting | College application strategy, decoded.</title>
+<meta name="description" content="Personalized college counseling by Helix College Consulting, helping students craft applications and secure top college acceptances with expert guidance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Urbanist:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f3edf8;
+  --surface: #f3edf8;
+  --shadow-light: #ffffff;
+  --shadow-dark: #d5c5df;
+  --ink: #10002B;
+  --muted: #4a3b5c;
+  --purple: #7b2cbf;
+  --purple-soft: rgba(123, 44, 191, 0.12);
+  --border-crisp: rgba(255, 255, 255, 0.85);
+  --head: "Urbanist", "Poppins", "Helvetica Neue", Arial, sans-serif;
+  --body: "Poppins", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { font-size: 16px; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--head); margin: 0; line-height: 1.12; letter-spacing: -0.02em; }
+p { margin: 0; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 8px; top: 8px; background: #fff; padding: 8px 12px; z-index: 100; }
+
+/* ---------- Fixed Drifting Double-Helix SVG Layer ---------- */
+.dna-bg-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.08;
+  overflow: hidden;
+}
+.dna-bg-layer svg {
+  width: 100%;
+  height: 100%;
+  animation: dnaDrift 28s linear infinite;
+}
+@keyframes dnaDrift {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-240px); }
+}
+
+/* Ensure all page content sits cleanly above the DNA watermark */
+header, main, footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- Header ---------- */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(243, 237, 248, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(123, 44, 191, 0.14);
+  box-shadow: 0 6px 24px rgba(16, 0, 43, 0.05);
+}
+.nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 0.75rem 3rem;
+  min-height: 5rem;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+.nav .logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+.nav .logo img { height: 3.5rem; width: auto; }
+.nav ul { list-style: none; display: flex; gap: 2.75rem; margin: 0; padding: 0; }
+.nav ul a {
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.nav ul a:hover, .nav ul a.active {
+  color: var(--purple);
+  border-bottom-color: var(--purple);
+}
+.nav .book { justify-self: end; }
+.burger { display: none; justify-self: end; background: none; border: 0; font-size: 1.75rem; color: var(--ink); cursor: pointer; }
+
+/* ---------- Neumorphic Pills ---------- */
+.neu-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--border-crisp);
+  border-radius: 999px;
+  font-family: var(--body);
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 6px 6px 14px var(--shadow-dark), -6px -6px 14px var(--shadow-light);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+.neu-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 8px 8px 18px var(--shadow-dark), -8px -8px 18px var(--shadow-light);
+  color: var(--purple);
+}
+.neu-pill.sm { padding: 0.6rem 1.55rem; font-size: 0.86rem; }
+.neu-pill.lg { padding: 1.05rem 2.35rem; font-size: 1rem; }
+.neu-pill.dark {
+  background: var(--ink);
+  color: #fbecff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 6px 6px 18px rgba(16, 0, 43, 0.24), -4px -4px 12px var(--shadow-light);
+}
+.neu-pill.dark:hover {
+  background: var(--purple);
+  color: #ffffff;
+}
+
+/* ---------- Page Views ---------- */
+.page-section {
+  display: block;
+}
+.page-section.hidden {
+  display: none;
+}
+
+/* ---------- Centered Minimalist Hero ---------- */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 5.5rem 2rem 3.5rem;
+}
+.dna-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.45rem 1.35rem;
+  background: var(--surface);
+  border-radius: 999px;
+  box-shadow: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
+  border: 1px solid rgba(123, 44, 191, 0.18);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--purple);
+  margin-bottom: 1.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.hero h1.tagline-main {
+  font-weight: 800;
+  font-size: 4.15rem;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  color: var(--ink);
+  max-width: 18ch;
+  margin: 0 auto;
+}
+.hero h1.tagline-main span.accent {
+  color: var(--purple);
+}
+.hero .tag {
+  font-size: 1.15rem;
+  color: var(--muted);
+  line-height: 1.65;
+  margin: 1.75rem auto 2.5rem;
+  max-width: 38rem;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.15rem;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------- Trust Strip ---------- */
+.trust-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 1120px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 1.5rem 2rem;
+  background: var(--surface);
+  border-radius: 22px;
+  box-shadow: 8px 8px 20px var(--shadow-dark), -8px -8px 20px var(--shadow-light);
+  border: 1px solid var(--border-crisp);
+  text-align: center;
+}
+.trust-item strong {
+  display: block;
+  font-family: var(--head);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--purple);
+  margin-bottom: 0.15rem;
+}
+.trust-item span {
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* ---------- DNA Node Divider ---------- */
+.dna-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  max-width: 960px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+  opacity: 0.65;
+}
+.dna-divider .line {
+  height: 2px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, var(--purple));
+}
+.dna-divider .line.right {
+  background: linear-gradient(90deg, var(--purple), transparent);
+}
+.dna-divider .nodes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.dna-divider .node {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--purple);
+}
+.dna-divider .node.mid {
+  width: 13px;
+  height: 13px;
+  background: var(--ink);
+  box-shadow: 0 0 0 3px rgba(123, 44, 191, 0.2);
+}
+
+/* ---------- Symmetrical 2x2 Offer Grid ---------- */
+.offer {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem 3rem;
+}
+.offer-head {
+  text-align: center;
+  max-width: 44rem;
+  margin: 0 auto 3rem;
+}
+.offer-head h2.title {
+  font-weight: 800;
+  font-size: 2.75rem;
+  margin-bottom: 0.75rem;
+}
+.offer-head p {
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.25rem;
+  margin-bottom: 3rem;
+}
+.neu-card {
+  background: var(--surface);
+  padding: 2.35rem;
+  border-radius: 26px;
+  box-shadow: 10px 10px 24px var(--shadow-dark), -10px -10px 24px var(--shadow-light);
+  border: 1px solid var(--border-crisp);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.neu-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 13px 13px 28px var(--shadow-dark), -13px -13px 28px var(--shadow-light);
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+.neu-card .num {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--purple);
+  font-family: var(--head);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+.card-tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--purple);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: var(--purple-soft);
+}
+.offer-grid h3 {
+  font-weight: 700;
+  font-size: 1.35rem;
+  margin-bottom: 0.85rem;
+  line-height: 1.25;
+}
+.offer-grid p {
+  font-size: 0.96rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.offer-cta {
+  text-align: center;
+}
+
+/* ---------- Carved Inset Consultation Form Section ---------- */
+.book-sec {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 3.5rem;
+  padding: 3.5rem;
+  max-width: 1180px;
+  margin: 1rem auto 4rem;
+  background: var(--surface);
+  border-radius: 32px;
+  box-shadow: inset 8px 8px 20px var(--shadow-dark), inset -8px -8px 20px var(--shadow-light);
+  border: 1px solid rgba(123, 44, 191, 0.16);
+  align-items: start;
+}
+.book-sec h2 {
+  font-weight: 800;
+  font-size: 2.75rem;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.25rem;
+}
+.book-sec p.lead {
+  font-size: 1.02rem;
+  color: var(--muted);
+  line-height: 1.65;
+  margin-bottom: 1.75rem;
+}
+.book-perks {
+  display: grid;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.book-perks span {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.book-perks i {
+  font-style: normal;
+  color: var(--purple);
+}
+
+form.hx { display: grid; gap: 1.15rem; }
+form.hx .grp > .lbl { display: block; font-size: 0.98rem; font-weight: 600; margin-bottom: 0.35rem; }
+form.hx .req { font-size: 0.75rem; color: var(--muted); margin-left: 0.3rem; font-weight: 400; }
+form.hx .sub { font-size: 0.75rem; display: block; margin-bottom: 0.25rem; color: var(--muted); }
+form.hx .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+form.hx input, form.hx textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 0.95rem;
+  background: var(--surface);
+  border: 1px solid rgba(123, 44, 191, 0.22);
+  border-radius: 999px;
+  padding: 0.65rem 1.25rem;
+  height: 2.95rem;
+  color: var(--ink);
+  box-shadow: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
+}
+form.hx textarea {
+  height: 6.5rem;
+  border-radius: 1.35rem;
+  padding: 0.9rem 1.25rem;
+  resize: vertical;
+}
+form.hx input:focus, form.hx textarea:focus {
+  outline: 2px solid var(--purple);
+  outline-offset: 1px;
+}
+
+/* ---------- About Section (Two-Column Sidebar + Bio & Cards Layout) ---------- */
+.about-layout {
+  display: grid;
+  grid-template-columns: 330px 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem 2.5rem;
+  align-items: start;
+}
+.about-sidebar {
+  display: grid;
+  gap: 1.75rem;
+}
+.profile-card {
+  background: var(--surface);
+  border-radius: 28px;
+  padding: 2.35rem 1.85rem;
+  box-shadow: 10px 10px 24px var(--shadow-dark), -10px -10px 24px var(--shadow-light);
+  border: 1px solid var(--border-crisp);
+  text-align: center;
+}
+.profile-monogram {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 1.25rem;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: inset 5px 5px 10px var(--shadow-dark), inset -5px -5px 10px var(--shadow-light);
+  border: 1px solid rgba(123, 44, 191, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--head);
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--purple);
+}
+.profile-card h2.name {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+.profile-card .role {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--purple);
+  padding-bottom: 1.35rem;
+  margin-bottom: 1.15rem;
+  border-bottom: 1px solid rgba(123, 44, 191, 0.14);
+}
+.profile-specs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  font-size: 0.82rem;
+}
+.profile-specs li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid rgba(123, 44, 191, 0.1);
+}
+.profile-specs li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.profile-specs .k {
+  color: var(--muted);
+  font-weight: 400;
+  flex-shrink: 0;
+}
+.profile-specs .v {
+  color: var(--ink);
+  font-weight: 700;
+  text-align: right;
+}
+
+.outcomes-card {
+  background: var(--surface);
+  border-radius: 22px;
+  padding: 1.6rem 1.85rem;
+  box-shadow: inset 5px 5px 12px var(--shadow-dark), inset -5px -5px 12px var(--shadow-light);
+  border: 1px solid rgba(123, 44, 191, 0.15);
+}
+.outcomes-card .eyebrow {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 0.55rem;
+}
+.outcomes-card p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.about-main .eyebrow-pill {
+  display: inline-block;
+  padding: 0.4rem 1.15rem;
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
+  border: 1px solid rgba(123, 44, 191, 0.16);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--purple);
+  margin-bottom: 1.15rem;
+}
+.about-main h1 {
+  font-weight: 800;
+  font-size: 3.1rem;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.35rem;
+}
+.about-main .lead-copy p {
+  font-size: 1.03rem;
+  color: var(--muted);
+  line-height: 1.72;
+  margin-bottom: 1.25rem;
+}
+.about-main .lead-copy strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+.about-subgrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+  margin-top: 2rem;
+}
+.about-subcard {
+  background: var(--surface);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 10px 10px 24px var(--shadow-dark), -10px -10px 24px var(--shadow-light);
+  border: 1px solid var(--border-crisp);
+}
+.about-subcard h3 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--ink);
+  margin-bottom: 0.85rem;
+  line-height: 1.25;
+}
+.about-subcard p {
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.68;
+}
+
+/* ---------- FAQs Section ---------- */
+.faq {
+  padding: 3.5rem 2rem 2rem;
+  max-width: 980px;
+  margin: 0 auto;
+}
+.faq h1 { font-weight: 800; font-size: 3rem; text-align: center; margin-bottom: 2.5rem; }
+.faq .list {
+  background: var(--surface);
+  border-radius: 28px;
+  box-shadow: 10px 10px 24px var(--shadow-dark), -10px -10px 24px var(--shadow-light);
+  border: 1px solid var(--border-crisp);
+  overflow: hidden;
+}
+.faq details { border-top: 1px solid rgba(123, 44, 191, 0.12); }
+.faq details:first-child { border-top: none; }
+.faq summary {
+  list-style: none;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 1fr 2rem;
+  align-items: center;
+  padding: 1.75rem 2.25rem;
+  font-family: var(--head);
+  font-weight: 700;
+  font-size: 1.22rem;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: "+";
+  justify-self: end;
+  font-family: var(--body);
+  font-weight: 400;
+  font-size: 1.75rem;
+  color: var(--purple);
+}
+.faq details[open] summary::after { content: "—"; }
+.faq details .ans {
+  padding: 0 2.25rem 2rem;
+  font-size: 0.98rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* ---------- Contact Page Section ---------- */
+.contact {
+  padding: 3.5rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+.contact h1 { font-weight: 800; font-size: 3rem; margin-bottom: 1.25rem; }
+.contact .intro { max-width: 44rem; margin: 0 auto 1.25rem; font-size: 1.05rem; color: var(--muted); }
+.contact .mail {
+  display: inline-block;
+  margin-bottom: 2.5rem;
+  font-size: 1.25rem;
+  text-decoration: none;
+  color: var(--purple);
+  font-weight: 700;
+}
+.contact .mail:hover { text-decoration: underline; }
+.contact form.hx {
+  max-width: 46rem;
+  margin: 0 auto;
+  text-align: left;
+  background: var(--surface);
+  padding: 3rem;
+  border-radius: 30px;
+  box-shadow: 10px 10px 24px var(--shadow-dark), -10px -10px 24px var(--shadow-light);
+  border: 1px solid var(--border-crisp);
+}
+
+.cta {
+  text-align: center;
+  padding: 3rem 1.5rem 4rem;
+  max-width: 820px;
+  margin: 0 auto;
+}
+.cta h2 { font-weight: 800; font-size: 2.45rem; margin-bottom: 1.75rem; }
+
+/* ---------- Footer ---------- */
+footer {
+  padding: 3rem 3rem 3.5rem;
+  background: var(--surface);
+  border-top: 1px solid rgba(123, 44, 191, 0.14);
+  margin-top: 3rem;
+}
+.foot {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  align-items: center;
+  max-width: 1240px;
+  margin: 0 auto;
+  gap: 2rem;
+}
+.foot h2 { font-weight: 800; font-size: 1.85rem; margin-bottom: 0.4rem; }
+.foot .tagl { font-style: italic; font-size: 1rem; color: var(--muted); margin-bottom: 0.65rem; }
+.foot .op { font-size: 0.85rem; color: var(--muted); }
+.foot .exp { display: flex; gap: 2.25rem; justify-content: flex-end; font-weight: 600; }
+.foot .exp a { text-decoration: none; color: var(--ink); }
+.foot .exp a:hover { color: var(--purple); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .about-layout { grid-template-columns: 1fr; gap: 2.25rem; }
+}
+@media (max-width: 920px) {
+  .book-sec { grid-template-columns: 1fr; padding: 2.25rem; }
+}
+@media (max-width: 768px) {
+  .nav { grid-template-columns: 1fr auto; padding: 0.6rem 1.5rem; }
+  .nav ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    flex-direction: column;
+    gap: 1.2rem;
+    padding: 1.75rem 2rem;
+    box-shadow: 0 12px 24px rgba(16, 0, 43, 0.12);
+    border-bottom: 1px solid rgba(123, 44, 191, 0.2);
+  }
+  .nav ul.open { display: flex; }
+  .nav .book { display: none; }
+  .burger { display: block; }
+  .hero { padding: 4rem 1.5rem 2.5rem; }
+  .hero h1.tagline-main { font-size: 2.75rem; }
+  .trust-strip { grid-template-columns: 1fr; gap: 1rem; margin: 0 1.5rem 2rem; }
+  .offer-grid, .about-subgrid { grid-template-columns: 1fr; }
+  .about-main h1 { font-size: 2.35rem; }
+  form.hx .two { grid-template-columns: 1fr; }
+  .contact form.hx { padding: 2rem 1.5rem; }
+  .foot { grid-template-columns: 1fr; text-align: center; }
+  .foot .exp { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .dna-bg-layer svg { animation: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to Content</a>
+
+<!-- Background Kinetic Double-Helix Watermark -->
+<div class="dna-bg-layer" aria-hidden="true">
+  <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+    <defs>
+      <pattern id="helix-strand" width="240" height="240" patternUnits="userSpaceOnUse">
+        <path d="M 40 0 C 40 60, 200 60, 200 120 C 200 180, 40 180, 40 240" fill="none" stroke="#7b2cbf" stroke-width="2.5"/>
+        <path d="M 200 0 C 200 60, 40 60, 40 120 C 40 180, 200 180, 200 240" fill="none" stroke="#10002B" stroke-width="2" stroke-dasharray="6 4"/>
+        <line x1="65" y1="30" x2="175" y2="30" stroke="#7b2cbf" stroke-width="1.5"/>
+        <line x1="65" y1="90" x2="175" y2="90" stroke="#7b2cbf" stroke-width="1.5"/>
+        <line x1="65" y1="150" x2="175" y2="150" stroke="#7b2cbf" stroke-width="1.5"/>
+        <line x1="65" y1="210" x2="175" y2="210" stroke="#7b2cbf" stroke-width="1.5"/>
+        <circle cx="40" cy="0" r="4.5" fill="#7b2cbf"/>
+        <circle cx="200" cy="0" r="4.5" fill="#10002B"/>
+        <circle cx="120" cy="60" r="5" fill="#7b2cbf"/>
+        <circle cx="40" cy="120" r="4.5" fill="#10002B"/>
+        <circle cx="200" cy="120" r="4.5" fill="#7b2cbf"/>
+        <circle cx="120" cy="180" r="5" fill="#7b2cbf"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="120%" fill="url(#helix-strand)"/>
+  </svg>
+</div>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#home" data-route="home" aria-label="Helix College Consulting home">
+      <img src="https://images.squarespace-cdn.com/content/v1/69a8e1f21397c87d1881badc/96c14b71-4c61-4273-a20f-c19890c98a89/Helix+Logo+c-Photoroom.png?format=1500w" alt="Helix College Consulting">
+    </a>
+    <ul id="menu">
+      <li><a data-route="home" href="#home" class="active">Home</a></li>
+      <li><a data-route="about" href="#about">About Me</a></li>
+      <li><a data-route="faqs" href="#faqs">FAQs</a></li>
+      <li><a data-route="contact" href="#contact">Contact</a></li>
+    </ul>
+    <a class="neu-pill sm book" data-route="contact" href="#contact">Book now</a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HOME ============ -->
+<div class="page-section" id="page-home">
+  <!-- Centered Minimalist Hero -->
+  <section class="hero">
+    <div class="dna-badge">
+      <span>✦</span> Princeton Graduate &amp; Expert Advisor
+    </div>
+    <h1 class="tagline-main">College application strategy, <span class="accent">decoded.</span></h1>
+    <p class="tag">Bespoke, one-on-one college admissions strategy for ambitious students—guided by a Princeton alumna with a 100% placement track record.</p>
+    <div class="hero-actions">
+      <a class="neu-pill dark lg" data-route="contact" href="#contact">Schedule a Free Consultation &rarr;</a>
+      <a class="neu-pill lg" data-route="about" href="#about">Meet Heidi</a>
+    </div>
+  </section>
+
+  <!-- Trust Strip -->
+  <div class="trust-strip">
+    <div class="trust-item">
+      <strong>100%</strong>
+      <span>College Acceptance Track Record</span>
+    </div>
+    <div class="trust-item">
+      <strong>Ivy+ Placements</strong>
+      <span>Harvard, Penn &amp; UC Alumni</span>
+    </div>
+    <div class="trust-item">
+      <strong>1:1 Direct Access</strong>
+      <span>No Hand-offs to Junior Staff</span>
+    </div>
+  </div>
+
+  <!-- Stylized DNA Node Divider -->
+  <div class="dna-divider" aria-hidden="true">
+    <div class="line"></div>
+    <div class="nodes"><span class="node"></span><span class="node mid"></span><span class="node"></span></div>
+    <div class="line right"></div>
+  </div>
+
+  <!-- Symmetrical 2x2 Offer Grid -->
+  <section class="offer">
+    <div class="offer-head">
+      <h2 class="title">A Strategic Approach to Admissions</h2>
+      <p>Tailored advising built around your student's intellectual curiosity, extracurricular depth, and long-term goals.</p>
+    </div>
+    <div class="offer-grid">
+      <div class="neu-card">
+        <div class="card-header">
+          <div class="num">01</div>
+          <span class="card-tag">Proven Pedigree</span>
+        </div>
+        <h3>Expert counseling from an Ivy League graduate</h3>
+        <p>Students in past years got into the nation’s top colleges with our advising strategies. Alumni have gone to Harvard, Penn, the University of California, and more.</p>
+      </div>
+      <div class="neu-card">
+        <div class="card-header">
+          <div class="num">02</div>
+          <span class="card-tag">Bespoke Roadmaps</span>
+        </div>
+        <h3>Personalized advising tailored to individual needs</h3>
+        <p>Whether refining an existing college list or starting from scratch, we reject one-size-fits-all templates to build an authentic narrative around your strengths.</p>
+      </div>
+      <div class="neu-card">
+        <div class="card-header">
+          <div class="num">03</div>
+          <span class="card-tag">End-to-End Guidance</span>
+        </div>
+        <h3>Preparation from start to finish</h3>
+        <p>From early major exploration and school selection all the way to essay refinement, interviewing, and transition to college, we support every milestone.</p>
+      </div>
+      <div class="neu-card">
+        <div class="card-header">
+          <div class="num">04</div>
+          <span class="card-tag">Flexible Engagement</span>
+        </div>
+        <h3>Flexible pricing packages to suit your needs</h3>
+        <p>Choose between targeted hourly consultations for essay reviews or comprehensive, full-cycle partnerships tailored precisely to your family's timeline.</p>
+      </div>
+    </div>
+    <div class="offer-cta">
+      <a class="neu-pill lg" data-route="about" href="#about">Learn More About Heidi's Methodology &rarr;</a>
+    </div>
+  </section>
+
+  <!-- Stylized DNA Node Divider -->
+  <div class="dna-divider" aria-hidden="true">
+    <div class="line"></div>
+    <div class="nodes"><span class="node"></span><span class="node mid"></span><span class="node"></span></div>
+    <div class="line right"></div>
+  </div>
+
+  <!-- Carved Inset Consultation Section -->
+  <section class="book-sec">
+    <div>
+      <h2>Ready to get into college?</h2>
+      <p class="lead">Schedule a complimentary initial consultation to discuss your student's goals, timeline, and the right advising structure. We will respond within 2 business days.</p>
+      <div class="book-perks">
+        <span><i>✓</i> Complimentary 30-Minute Virtual Strategy Call</span>
+        <span><i>✓</i> Direct Advising with Heidi (Princeton '24)</span>
+        <span><i>✓</i> Hourly &amp; Full-Cycle Options Available</span>
+      </div>
+    </div>
+    <form class="hx" data-mail>
+      <div class="grp">
+        <span class="lbl">Name</span>
+        <div class="two">
+          <label><span class="sub">First Name <span class="req">(required)</span></span><input name="first" required autocomplete="given-name"></label>
+          <label><span class="sub">Last Name <span class="req">(required)</span></span><input name="last" required autocomplete="family-name"></label>
+        </div>
+      </div>
+      <label class="grp"><span class="lbl">Email <span class="req">(required)</span></span><input type="email" name="email" required autocomplete="email"></label>
+      <label class="grp"><span class="lbl">Message &amp; Availability <span class="req">(required)</span></span><textarea name="message" placeholder="Share student graduation year, areas of interest, and preferred times for a video call..." required></textarea></label>
+      <button class="neu-pill dark lg" type="submit">Send Consultation Request &rarr;</button>
+    </form>
+  </section>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<div class="page-section hidden" id="page-about">
+  <section class="about-layout">
+    <!-- Left Sidebar: Profile Card + Notable Alumni Outcomes -->
+    <aside class="about-sidebar">
+      <div class="profile-card">
+        <div class="profile-monogram" aria-hidden="true">H</div>
+        <h2 class="name">Heidi</h2>
+        <span class="role">Founder &amp; Primary Advisor</span>
+        <ul class="profile-specs">
+          <li>
+            <span class="k">Alma Mater:</span>
+            <span class="v">Princeton University</span>
+          </li>
+          <li>
+            <span class="k">Academic Focus:</span>
+            <span class="v">Molecular Bio &amp; Neuro</span>
+          </li>
+          <li>
+            <span class="k">Headquarters:</span>
+            <span class="v">Boston, MA</span>
+          </li>
+          <li>
+            <span class="k">Advising Scope:</span>
+            <span class="v">Nationwide (Remote)</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="outcomes-card">
+        <span class="eyebrow">Notable Alumni Outcomes</span>
+        <p>Harvard University, University of Pennsylvania, University of California system, and top national research universities.</p>
+      </div>
+    </aside>
+
+    <!-- Right Main Column: Bio + Two Philosophy Cards -->
+    <div class="about-main">
+      <span class="eyebrow-pill">Advisor Background &amp; Philosophy</span>
+      <h1>Who will advise you?</h1>
+      <div class="lead-copy">
+        <p>Hi, I’m <strong>Heidi</strong>, the founder and primary advisor here at Helix. Currently, I am based and largely work out of Boston, but welcome clients from across the US.</p>
+        <p>I graduated from <strong>Princeton University</strong>, where I studied molecular biology and neuroscience, conducted extensive laboratory research, and participated in collegiate dance groups. Alongside my studies, I spent all 4 years providing college counseling through a non-profit organization—guiding students into their dream schools including <strong>Harvard, Penn, the University of California</strong>, and more.</p>
+      </div>
+
+      <div class="about-subgrid">
+        <div class="about-subcard">
+          <h3>Why do I counsel?</h3>
+          <p>College counseling was integral to my own success as an applicant. As an incoming first-year at Princeton, I immediately knew I wanted to provide the same high-caliber mentorship to help other students reach their target institutions. Through formal counselor training and years of hands-on advising, I built Helix to deliver that exact advantage.</p>
+        </div>
+        <div class="about-subcard">
+          <h3>What makes my advising distinct?</h3>
+          <p>My advising strategy recognizes that this is <em>your</em> process. I provide structured, strategic guidance that moves your application forward while preserving your authentic voice and ownership. Together, we clarify your academic goals, highlight your intellectual curiosity, and present your strongest possible candidacy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to learn more? Schedule a free consultation today!</h2>
+    <a class="neu-pill dark lg" data-route="contact" href="#contact">Contact us &rarr;</a>
+  </section>
+</div>
+
+<!-- ============ FAQS ============ -->
+<div class="page-section hidden" id="page-faqs">
+  <section class="faq">
+    <h1>Frequently asked questions</h1>
+    <div class="list">
+      <details open><summary>I'm interested! How do I begin working with you?</summary>
+        <p class="ans">That’s great! Please reach out via our contact form or email and we will be in touch about scheduling a free consultation where you can learn more about our specific services and pricing.</p></details>
+      <details><summary>Do you have any spots available for this upcoming cycle?</summary>
+        <p class="ans">Yes! We are fortunate to be able to offer expanded services this year, and still have a few spots available for students who are graduating high school in 2027 and applying to college in the fall of 2026.</p></details>
+      <details><summary>Who will I be advised by during the application process?</summary>
+        <p class="ans">Students are advised by a Princeton graduate who has several years of experience providing counseling to talented high schoolers.</p></details>
+      <details><summary>How successful are advising outcomes?</summary>
+        <p class="ans">100% of prior students have been accepted into colleges and consistently expressed satisfaction with their advising outcomes, including Harvard, Penn, and the University of California.</p></details>
+      <details><summary>What is your approach to advising?</summary>
+        <p class="ans">We take the time to get to know our students and provide attentive, highly personalized counseling that fits every student’s particular needs.</p></details>
+      <details><summary>What particular services are advisors able to provide?</summary>
+        <p class="ans">Our services cover deciding on a major, building a college list, submitting financial aid documentation, writing essays, interviewing, choosing your best fit school, and more.</p></details>
+      <details><summary>Do you provide SAT- or ACT-specific tutoring?</summary>
+        <p class="ans">We do not provide tutoring for standardized testing at this time, but we can help you make a testing plan.</p></details>
+      <details><summary>Do you only advise students interested in T20 schools?</summary>
+        <p class="ans">No! Everyone who can benefit from college application advice is welcome to use our services regardless of GPA or test scores.</p></details>
+      <details><summary>Where does Helix operate? Can I receive advising in my city?</summary>
+        <p class="ans">Helix is based out of Boston, MA, but as services are offered entirely remotely, we work with students from many different geographical backgrounds.</p></details>
+      <details><summary>How do you price your services?</summary>
+        <p class="ans">Hourly services and comprehensive cycle-wide packages are available. Please contact us for a free consultation for updated pricing details.</p></details>
+    </div>
+  </section>
+  <section class="cta">
+    <h2>Ready to learn more? Schedule a free consultation today!</h2>
+    <a class="neu-pill dark lg" data-route="contact" href="#contact">Contact us &rarr;</a>
+  </section>
+</div>
+
+<!-- ============ CONTACT ============ -->
+<div class="page-section hidden" id="page-contact">
+  <section class="contact">
+    <h1>Contact Us</h1>
+    <p class="intro">Please provide your name, contact information, and availability for a virtual meeting via email or by submitting the form below. We will be in touch within 2 business days.</p>
+    <a class="mail" href="mailto:heidi@helixcollegeconsulting.org?subject=Free%20Consultation%20Request">heidi@helixcollegeconsulting.org</a>
+    <form class="hx" data-mail>
+      <div class="grp">
+        <span class="lbl">Name</span>
+        <div class="two">
+          <label><span class="sub">First Name <span class="req">(required)</span></span><input name="first" required autocomplete="given-name"></label>
+          <label><span class="sub">Last Name <span class="req">(required)</span></span><input name="last" required autocomplete="family-name"></label>
+        </div>
+      </div>
+      <label class="grp"><span class="lbl">Email <span class="req">(required)</span></span><input type="email" name="email" required autocomplete="email"></label>
+      <label class="grp"><span class="lbl">Message &amp; Availability <span class="req">(required)</span></span><textarea name="message" placeholder="Tell us about your student's graduation year, goals, and preferred times for a video call..." required></textarea></label>
+      <button class="neu-pill dark lg" type="submit">Open Email App &amp; Send &rarr;</button>
+    </form>
+  </section>
+</div>
+
+</main>
+
+<footer>
+  <div class="foot">
+    <div>
+      <h2>Helix College Consulting</h2>
+      <p class="tagl">College application strategy, decoded.</p>
+      <p class="op">Operating out of Boston, MA &bull; Serving students nationwide.</p>
+    </div>
+    <div class="exp">
+      <a data-route="home" href="#home">Home</a>
+      <a data-route="about" href="#about">About</a>
+      <a data-route="faqs" href="#faqs">FAQs</a>
+      <a data-route="contact" href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var pages = ['home', 'about', 'faqs', 'contact'];
+  var titles = {
+    home: 'Helix College Consulting | College application strategy, decoded.',
+    about: 'About Me | Helix College Consulting',
+    faqs: 'FAQs | Helix College Consulting',
+    contact: 'Contact | Helix College Consulting'
+  };
+  var menu = document.getElementById('menu');
+  var burger = document.getElementById('burger');
+
+  function showPage(pageId) {
+    if (pages.indexOf(pageId) === -1) pageId = 'home';
+    pages.forEach(function(p) {
+      var el = document.getElementById('page-' + p);
+      if (el) {
+        if (p === pageId) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      }
+    });
+    document.querySelectorAll('header [data-route]').forEach(function(link) {
+      link.classList.toggle('active', link.getAttribute('data-route') === pageId);
+    });
+    document.title = titles[pageId];
+    if (menu) menu.classList.remove('open');
+    if (burger) burger.setAttribute('aria-expanded', 'false');
+    window.scrollTo(0, 0);
+  }
+
+  function handleHash() {
+    var hash = (window.location.hash || '#home').replace('#', '');
+    showPage(hash);
+  }
+
+  window.addEventListener('hashchange', handleHash);
+  handleHash();
+
+  if (burger && menu) {
+    burger.addEventListener('click', function() {
+      var isOpen = menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+
+  /* Pre-load user's email client with form contents addressed to Heidi */
+  document.querySelectorAll('form[data-mail]').forEach(function(form) {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var first = form.first.value.trim();
+      var last = form.last.value.trim();
+      var email = form.email.value.trim();
+      var msg = form.message.value.trim();
+      var subject = 'Free Consultation Request — ' + first + ' ' + last;
+      var body = 'Name: ' + first + ' ' + last + '\n' +
+                 'Email: ' + email + '\n\n' +
+                 'Message & Availability:\n' + msg;
+      window.location.href = 'mailto:heidi@helixcollegeconsulting.org?subject=' +
+        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    });
+  });
+});
+</script>
+</body>
+</html>
